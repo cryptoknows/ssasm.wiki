@@ -2,7 +2,7 @@ The SQL Script Assembler (SSAsm) is designed to streamline a number of activitie
 
 * Consolidating Execution Scripts -- SSAsm assembles .sql scripts ("fragments") into a single turn-key master execution script that can be easily moved / e-mailed / run between environments (versus manually maintaining such scripts which can introduce loads of human errors and rework)
 
-* Automating Assembly - SSAsm will scan and assemble multiple .sql fragments for a particular schema whether they exist within a single directory or multiple directories
+* Automating Script Assembly - SSAsm will scan and assemble multiple .sql fragments for a particular schema whether they exist within a single directory or multiple directories
 
 * Maintaining Integrity - SSAsm leaves the original scripts untouched for historical purposes to reduce the chance of human error between script handoff, manual integration, etc.
 
