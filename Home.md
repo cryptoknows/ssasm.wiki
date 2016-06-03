@@ -50,9 +50,10 @@ _Name with comments added:_
 
 * Bash Shell
 * Linux or OS X
-
+* SQL PLus + Oracle
 ---
 
 **KNOWN ISSUES:**
 
 * SSAsm does not support cross-schema build order dependencies (A.TABLE -> B. PROCEDURE -> A.PROCEDURE)
+* Currently only supports Oracle (due to use of SPOOL, PROMPT, and ACCEPT commands)
